@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f9f9f9;
+  display: inline-flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+header {
+  background-color: white;
+  padding: 25px;
+  margin: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 1920px;
+}
+
+input {
+  color: black;
+}
+
+main {
+  width: 80%;
+  
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 100px;
+  padding-left: 40px;
+  width: 20%;
+  
+  
+}
+
+#esquerda {
+  display: flex;
+  justify-content: space-evenly;
+  width: 146px;
+  gap: 20px;
+}
+
+#centro {
+  display: flex;
+  position: absolute;
+  width: 425px;
+}
+
+#centro input {
+  color: black;
+  width: 348px;
+  height: 40px;
+  padding-right: 412px;
+}
+
+#centro button {
+  position: absolute;
+  right: 5px;
+  height: 40px;
+  width: 46px;
+}
+
+#direita {
+  display: flex;
+  gap: 20px;
+  width: 200px;
+  height: 28px;
+}
+
+#tituloVideo {
+  padding-top: 10px;
+  padding-bottom: 25px;
+}
+
+.conteudoVideo {
+  display: inline-flex;
+  flex-direction: column;
+  margin-top: 40px;
+  margin-left: 50px;
+  width: 1200px;
+  height: 750px;
+}
+
+.conteudoBarra {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-top: 100px;  
+  width: 100%;
+  
+}
+
+#video-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 1000px;
+  height: 42px;
+}
+
+.thumb {
+  align-items: flex-start;
+  justify-content: stretch;
+  gap: 10px;
+  display: block;
+  width: 250px;
+  margin-bottom: 30px;
+}
+
+.thumb img {
+  width: 250px;
+}
+
+.thumb-info {
+  display: block;
+  
+}
+
+.thumb-info h4 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+#tituloVideo {
+  margin-top: 0;
+  height: 20px;
+}
+
+small {
+  font-weight: lighter;
+  font-size: 16px;
+  color: grey;
+  width: 800px;
+}
+
+footer {
+  font-size: 13px;
+  text-align: center;
+}
+
+#conteudos{
+  display: inline-flex;
+}
